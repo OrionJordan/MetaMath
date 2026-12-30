@@ -10,4 +10,6 @@ This database formalizes first order logic with equality. It was taken from set.
 
 ## Elementary Geometry
 
-Formalizing Elementary Geometry. W.I.P. Chapters 1-8 Formalized.
+Formalizing Elementary Geometry. Chapters 1-8 Formalized.
+
+My current project is an attempt to determine whether each of the unknown axioms A1, A3, A7, are independent or dependent on the other axioms. Currently I have a proof of A3 from the other axioms and a model in which A7 fails (formalization pending). 
